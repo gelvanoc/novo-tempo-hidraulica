@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Simples - Novo Tempo Hidráulica</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            text-align: center;
+        }
+        
+        .qr-simple {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            display: inline-block;
+            margin: 20px;
+        }
+        
+        .qr-simple img {
+            max-width: 300px;
+            height: auto;
+        }
+        
+        .info {
+            margin-top: 20px;
+            color: #666;
+        }
+        
+        .download-link {
+            display: inline-block;
+            background: #1e40af;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+        
+        .download-link:hover {
+            background: #1e3a8a;
+        }
+    </style>
+</head>
+<body>
+    <div class="qr-simple">
+        <h2>Novo Tempo Hidráulica</h2>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://novotempohidraulica.com.br" alt="QR Code">
+        <div class="info">
+            <p><strong>Escaneie para acessar o site</strong></p>
+            <p>https://novotempohidraulica.com.br</p>
+        </div>
+        <a href="https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=https://novotempohidraulica.com.br" class="download-link" download="qr-code-novo-tempo-hidraulica.png">
+            📥 Baixar QR Code
+        </a>
+    </div>
+</body>
+</html> 
